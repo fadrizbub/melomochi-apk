@@ -1,8 +1,10 @@
 {
-  "versionName": "1.0.66",
-  "versionCode": 2067,
+  "versionName": "1.0.67",
+  "versionCode": 2068,
   "apkUrl": "https://raw.githubusercontent.com/fadrizbub/melomochi-apk/main/melomochi-latest-release.apk",
   "changelog": [
+    "MAINTENANCE: aplikasi akan maintenance selama beberapa hari ke depan karena migrasi database — selama maintenance, aplikasi tidak bisa digunakan untuk sementara",
+    "Tenang, semua data kamu aman: lagu, playlist, unduhan, dan akun tidak akan hilang. Aplikasi akan kembali normal setelah migrasi selesai, dan kami akan mengumumkannya lagi",
     "WAJIB UPDATE: versi ini memakai database baru hasil migrasi — update aplikasi agar lagu, playlist, dan fitur sosial tetap sinkron",
     "Navigasi story diperbaiki ala Instagram: geser kiri untuk lanjut, geser kanan untuk mundur, dan tombol kembali tidak lagi nyasar ke story awal user sebelumnya",
     "Ketukan next yang cepat kini maju tepat satu story, tidak lagi melompat atau kembali ke awal",
@@ -29,6 +31,8 @@
     "Mode gelap: jendela daftar lagu Artis di layar Cari kini gelap solid, tidak lagi transparan sehingga daftar artis di belakangnya tidak menembus"
   ],
   "changelog_en": [
+    "MAINTENANCE: the app will be under maintenance for the next few days due to a database migration — during maintenance, the app will be temporarily unavailable",
+    "Your data is safe: songs, playlists, downloads, and your account will not be lost. The app will be back to normal once the migration is done, and we will announce it again",
     "UPDATE REQUIRED: this version uses the new database from the migration — update the app so songs, playlists, and social features stay in sync",
     "Story navigation fixed Instagram-style: swipe left for next, swipe right for previous, and going back no longer jumps to the previous user's first story",
     "Rapid next taps now advance exactly one story, without skipping or jumping back to the start",
