@@ -1,15 +1,11 @@
 {
-  "versionName": "1.0.67",
-  "versionCode": 2068,
   "apkUrl": "https://raw.githubusercontent.com/fadrizbub/melomochi-apk/main/melomochi-latest-release.apk",
   "changelog": [
-    "MAINTENANCE: aplikasi akan maintenance selama beberapa hari ke depan karena migrasi database — selama maintenance, aplikasi tidak bisa digunakan untuk sementara",
-    "Tenang, semua data kamu aman: lagu, playlist, unduhan, dan akun tidak akan hilang. Aplikasi akan kembali normal setelah migrasi selesai, dan kami akan mengumumkannya lagi",
-    "Abaikan saja pengumuman ini — jangan tekan Update, belum ada versi terbaru. Ini hanya pengumuman migrasi database, bukan update aplikasi"
+    "Migrasi database selesai"
   ],
   "changelog_en": [
-    "MAINTENANCE: the app will be under maintenance for the next few days due to a database migration — during maintenance, the app will be temporarily unavailable",
-    "Your data is safe: songs, playlists, downloads, and your account will not be lost. The app will be back to normal once the migration is done, and we will announce it again",
-    "Please ignore this notice — do not tap Update, there is no new version yet. This is only a database migration announcement, not an app update"
-  ]
+    "Database migration complete"
+  ],
+  "versionCode": 2071,
+  "versionName": "1.0.70"
 }
